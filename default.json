@@ -3,7 +3,6 @@
   "extends": ["config:recommended"],
   "enabledManagers": ["composer", "github-actions"],
   "timezone": "Europe/Amsterdam",
-  "schedule": ["before 6am on monday"],
   "minimumReleaseAge": "3 days",
   "prConcurrentLimit": 5,
   "dependencyDashboard": true,
